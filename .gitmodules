@@ -1,0 +1,3 @@
+[submodule "external/optimas"]
+	path = external/optimas
+	url = https://github.com/snap-stanford/optimas
